@@ -16,7 +16,7 @@ Content of the message.
 hello:
   trigger:
     content:
-      - hello
+    - hello
 ```
 
 ### uid
@@ -29,7 +29,7 @@ author uid of the message.
 hello:
   trigger:
     uid:
-      - 000000000000000000
+    - 000000000000000000
 ```
 
 ## return
@@ -42,7 +42,7 @@ If it's multiple elements, random return will be chosen.
 ```yaml
 hello:
   return:
-    - hi
+  - hi
 ```
 
 ## react

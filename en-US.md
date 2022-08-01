@@ -29,15 +29,17 @@ Shows link to this page.
 
 Shows list of the registered command.  
 If list is over 2000 unicode points, it will be send over file.  
-Otherwise, it will be send with embed.
+Otherwise, it will be send with embed.  
+It taking a command name (key in yaml) as an argument, only the command in question can be displayed.  
+The argument can take multiple values.
 
 ### delete
 
 Deletes registered command.
+It takes a command name (key in yaml) as an argument.  
+The argument can take multiple values.
 
-Ex: This deletes command called `key`.
-
-`m.delete key`
+Ex: `m.delete key`
 
 ### add
 
@@ -56,18 +58,5 @@ a:
 
 ## About yaml
 
-This bot stores data on yaml.  
-Because of the flexibility of the bot and yaml, one key may have multiple type/meanings.
-
-There are two types you can choose:
-
-### Basic
-
-Basic syntax, as `m.add` in above command reference explained, consists of single-and-simple key-value pair.  
-If input m.(`kye`), it returns value.  
-the value must be string.
-
-### Extended
-
-Extended syntax can be useful if you want to set more verbose triggers, or send flexible output.  
-If you want to know how to use this type of syntax, please check [reference](yaml-en) in another page.
+Bot behavior can be defined using yaml.
+For details, please refer to [reference](yaml-en).

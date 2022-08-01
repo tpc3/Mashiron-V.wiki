@@ -16,7 +16,7 @@ type: array[string]
 hello:
   trigger:
     content:
-      - hello
+    - hello
 ```
 
 ### uid
@@ -29,7 +29,7 @@ type: array[int]
 hello:
   trigger:
     uid:
-      - 000000000000000000
+    - 000000000000000000
 ```
 
 ## return
@@ -42,7 +42,7 @@ triggerで指定されたメッセージに対して返信をします。
 ```yaml
 hello:
   return:
-    - hi
+  - hi
 ```
 
 ## react
