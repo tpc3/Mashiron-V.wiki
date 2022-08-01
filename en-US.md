@@ -58,5 +58,5 @@ a:
 
 ## About yaml
 
-Bot behavior can be defined using yaml.
+Bot behavior can be defined using yaml.  
 For details, please refer to [reference](yaml-en).
