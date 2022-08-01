@@ -49,7 +49,7 @@ hello:
 
 type: array[string or int], char(1 char string)
 
-int => Guild emoji
+int => Guild emoji　　
 char => Normal emoji
 
 Reaction message to the channel.
