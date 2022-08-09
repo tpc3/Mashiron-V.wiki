@@ -84,6 +84,7 @@ This means that you can't import any modules.
 
 | variables | type | desc |
 | :-: | :-: | :-: |
+| rawMsg | string | raw message content (not splitted) |
 | scriptArgs | [string] | message content splitted by space |
 | name | string | authors global name |
 | nickname | string | authors nickname |
