@@ -84,6 +84,7 @@ hello:
 
 | 変数名 | type | 説明 |
 | :-: | :-: | :-: |
+| rawMsg | string | (空白で区切られていない)素のメッセージ |
 | scriptArgs | [string] | 空白で区切られたメッセージの中身 |
 | name | string | コマンドを実行した者のDiscordの名前 |
 | nickname | string | コマンドを実行した者のサーバーニックネーム |
